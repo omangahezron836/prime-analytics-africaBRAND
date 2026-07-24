@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlowAI Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="dashboard">
+
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar" aria-label="Main Navigation">
+        <h2>FlowAI</h2>
+        <nav>
+            <ul>
+                <li><a href="#dashboard" class="active">🏠 Dashboard</a></li>
+                <li><a href="#revenue">💰 Revenue</a></li>
+                <li><a href="#expenses">💳 Expenses</a></li>
+                <li><a href="#inventory">📦 Inventory</a></li>
+                <li><a href="#customers">👥 Customers</a></li>
+                <li><a href="#invoices">📑 Invoices</a></li>
+                <li><a href="#ai-advisor">🤖 AI Advisor</a></li>
+                <li><a href="#settings">⚙ Settings</a></li>
+            </ul>
+        </nav>
+    </aside>
+
+    <!-- Main Content Area -->
+    <main class="main-content">
+
+        <!-- Top Header Navigation -->
+        <header class="dashboard-navbar">
+            <div class="search-box">
+                <input type="search" id="search-input" placeholder="🔍 Search customers, invoices, expenses..." aria-label="Search">
+            </div>
+
+            <div class="dashboard-icons">
+                <button type="button" class="icon-btn" aria-label="Notifications">🔔</button>
+                <button type="button" class="icon-btn" aria-label="Messages">📧</button>
+                <time datetime="2026-07-24">📅 24 July 2026</time>
+                <span class="profile">👤 Hezron</span>
+            </div>
+        </header>
+
+        <!-- Welcome Banner -->
+        <section class="topbar">
+            <h1>Welcome Back, Hezron</h1>
+            <p>FlowAI Financial Operating System</p>
+        </section>
+
+        <!-- Statistics Cards -->
+        <section class="cards" aria-label="Key Performance Indicators">
+            <div class="card">
+                <h3>Business Health</h3>
+                <h2 id="health-score">0</h2>
+            </div>
+
+            <div class="card">
+                <h3>Today's Revenue</h3>
+                <h2 id="revenue">KSh 0</h2>
+            </div>
+
+            <div class="card">
+                <h3>Monthly Profit</h3>
+                <h2 id="profit">KSh 0</h2>
+            </div>
+
+            <div class="card">
+                <h3>Cash Available</h3>
+                <h2 id="cash">KSh 0</h2>
+            </div>
+        </section>
+
+        <!-- AI Recommendations -->
+        <section class="ai-panel">
+            <h2>🤖 AI Recommendations</h2>
+            <ul>
+                <li>Collect Invoice #546 immediately.</li>
+                <li>Fuel expenses increased by 11%.</li>
+                <li>Inventory will finish in 6 days.</li>
+                <li>Predicted cash flow remains healthy.</li>
+            </ul>
+        </section>
+
+        <!-- Recent Activity Table -->
+        <section class="activity">
+            <h2>Recent Activity</h2>
+            <div class="table-responsive">
+                <table id="activity-table">
+                    <thead>
+                        <tr>
+                            <th scope="col">Date</th>
+                            <th scope="col">Activity</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Today</td>
+                            <td>ABC Traders paid KSh 80,000</td>
+                        </tr>
+                        <tr>
+                            <td>Today</td>
+                            <td>Invoice #563 Created</td>
+                        </tr>
+                        <tr>
+                            <td>Yesterday</td>
+                            <td>Salary Payment Completed</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+    </main>
+
+</div>
+
+<script src="js/flowai.js"></script>
+
+</body>
+</html>
